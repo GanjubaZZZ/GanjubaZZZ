@@ -1,12 +1,13 @@
-#№№ 👋 Hi! I'm currently looking for a job. If I've piqued your interest, I'd be happy to talk to you further.
-## 🚀 About Me
-I'm a student who learns quickly and approaches tasks responsibly.  
-I don’t have commercial experience yet, but I’m highly motivated to grow.  
-I actively use professional research tools, quickly освоюю нові технології та знаходжу найефективніші рішення для задач.
+### 👋 Привіт! Зараз я шукаю роботу. Якщо я зацікавив вас, буду радий продовжити спілкування!
+
+## 🚀 Про мене
+Я студент, який швидко навчається та відповідально ставиться до завдань.  
+Маю невеликий комерційний досвід, також дуже мотивований розвиватися, та досягати нових вершин у сфері it!  
+Я активно використовую професійні інструменти для досліджень, швидко освоюю нові технології та знаходжу найефективніші рішення для завдань.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Технологічний стек
 
 - 🐍 Python (Core, asyncio)  
 - ⚡ JavaScript  
@@ -18,17 +19,17 @@ I actively use professional research tools, quickly освоюю нові тех
 
 ---
 
-## 🌍 Languages
+## 🌍 Мови
 
-- 🇺🇸 English — Pre-Intermediate  
-- 🇺🇦 Ukrainian — Effective Operational Proficiency  
+- 🇺🇸 Англійська — Pre-Intermediate  
+- 🇺🇦 Українська — Effective Operational Proficiency  
 
 ---
 
-## 📬 Contact Me
+## 📬 Зв'яжіться зі мною
 
 - Telegram: [@Zernitra](https://t.me/Zernitra)  
 - LinkedIn: https://www.linkedin.com/in/peajlhaya-kpica-18a755410/  
-- Email: podzubancuktimur@gmail.com  
+- Електронна пошта: podzubancuktimur@gmail.com  
 
 ---
