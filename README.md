@@ -1,5 +1,4 @@
 # 👋 Hi! What are you looking for?
-
 ## 🚀 About Me
 I'm a student who learns quickly and approaches tasks responsibly.  
 I don’t have commercial experience yet, but I’m highly motivated to grow.  
