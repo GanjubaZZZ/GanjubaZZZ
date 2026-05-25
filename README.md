@@ -1,5 +1,3 @@
-# 👋 Привет, я GanjubaZZZ
-
 ![Разделитель](https://dummyimage.com/800x2/E5D4ED/E5D4ED.png)
 
 ## 👋 Привет, я GanjubaZZZ
