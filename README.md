@@ -1,12 +1,12 @@
 # 👋 Привет, я GanjubaZZZ
 
-![Разделитель](https://via.placeholder.com/800x2/E5D4ED?text=)
+![Разделитель](https://placehold.co/800x2/E5D4ED)
 
 ## 👋 Привет, я GanjubaZZZ
 
 *(Информация о себе – оставьте пустой блок, заполните позже)*
 
-![Разделитель](https://via.placeholder.com/800x2/6D72C3?text=)
+![Разделитель](https://placehold.co/800x2/6D72C3)
 
 ## 🛠️ Навыки
 ![Python](https://img.shields.io/badge/-Python-E5D4ED?logo=python&logoColor=5941A9&style=for-the-badge)
@@ -16,22 +16,22 @@
 ![Docker](https://img.shields.io/badge/-Docker-E5D4ED?logo=docker&logoColor=5941A9&style=for-the-badge)
 ![Git](https://img.shields.io/badge/-Git-E5D4ED?logo=git&logoColor=5941A9&style=for-the-badge)
 
-![Разделитель](https://via.placeholder.com/800x2/5941A9?text=)
+![Разделитель](https://placehold.co/800x2/5941A9)
 
 ## 📱 Социальные сети & контакты
 [![Telegram](https://img.shields.io/badge/-Telegram-6D72C3?logo=telegram&logoColor=E5D4ED&style=for-the-badge)](https://t.me/Zernitra)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-6D72C3?logo=linkedin&logoColor=E5D4ED&style=for-the-badge)](https://www.linkedin.com/in/peajlhaya-kpica-18a755410/)
 [![Email](https://img.shields.io/badge/-Email-6D72C3?logo=gmail&logoColor=E5D4ED&style=for-the-badge)](mailto:podzubancuktimur@gmail.com)
 
-![Разделитель](https://via.placeholder.com/800x2/514F59?text=)
+![Разделитель](https://placehold.co/800x2/514F59)
 
 ## 📊 Статистика GitHub
 ![ГанжубаZZZ's GitHub stats](https://github-readme-stats.vercel.app/api?username=GanjubaZZZ&show_icons=true&theme=dark&bg_color=1D1128&title_color=E5D4ED&text_color=6D72C3&border_color=5941A9)
 ![Топ языки](https://github-readme-stats.vercel.app/api/top-langs/?username=GanjubaZZZ&layout=compact&theme=dark&bg_color=1D1128&title_color=E5D4ED&text_color=6D72C3&border_color=5941A9)
 
-![Разделитель](https://via.placeholder.com/800x2/1D1128?text=)
+![Разделитель](https://placehold.co/800x2/1D1128)
 
 ## 🎨 Анимации (по желанию)
-![Анимированный разделиator](assets/animated-divider.gif)
+![Анимированный разделитель](assets/animated-divider.gif)
 
-![Разделитель](https://via.placeholder.com/800x2/E5D4ED?text=)
+![Разделитель](https://placehold.co/800x2/E5D4ED)
