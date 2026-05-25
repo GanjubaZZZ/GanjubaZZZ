@@ -1,4 +1,4 @@
-# 👋 Hi! What are you looking for?
+#№№ 👋 Hi! I'm currently looking for a job. If I've piqued your interest, I'd be happy to talk to you further.
 ## 🚀 About Me
 I'm a student who learns quickly and approaches tasks responsibly.  
 I don’t have commercial experience yet, but I’m highly motivated to grow.  
